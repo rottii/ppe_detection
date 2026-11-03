@@ -1,0 +1,6 @@
+*
+
+!.gitignore
+!detect.py
+!train.py
+!data.yaml
